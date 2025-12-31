@@ -1,0 +1,8 @@
+{
+  "name": "MindShake AI",
+  "description": "A high-security, agentic memory platform for MigSak using Gemini 3 Flash for sub-second PII-aware synthesis and hybrid search.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
