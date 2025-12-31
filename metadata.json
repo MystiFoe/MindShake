@@ -1,0 +1,10 @@
+
+{
+  "name": "MindShake AI v2.0",
+  "description": "Enterprise-grade agentic memory platform. Secure-by-design vault for MigSak intelligence assets.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "notifications"
+  ]
+}
